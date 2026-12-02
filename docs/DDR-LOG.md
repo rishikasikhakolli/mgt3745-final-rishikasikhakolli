@@ -13,3 +13,4 @@
 | DDR-009 | 2026-12-02 | Code evals for F-01, F-02, F-03 rows | Claude | ~30 minutes | Rishika, ran npm test (11 of 11 passing) and checked each test name matches a FEATURES.md row | Done |
 | DDR-010 | 2026-12-02 | USERS.md users and diagram | Claude | ~20 minutes | Rishika, checked each evidence line against FEEDBACK.md | Done |
 | DDR-011 | 2026-12-02 | ARCHITECTURE.md diagram and Trust Boundary | Claude | ~20 minutes | Rishika, checked the diagram and Trust Boundary against the deployed app and ADR-001 | Done |
+| DDR-012 | 2026-12-02 | F-01d: message when the server can't be reached | Kept human | ~1 hour | Rishika, tested with wifi off after the page loaded | Open |
