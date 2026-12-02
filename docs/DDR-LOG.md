@@ -10,4 +10,4 @@
 | DDR-006 | 2026-11-11 | Exit plans | Claude | ~30 minutes | Rishika, checked each substitute and ran the D1 export | Done |
 | DDR-007 | 2026-11-12 | Final RAT | Claude | ~30 minutes | Rishika, chose the RAT | Done |
 | DDR-008 | 2026-11-19 | Photos and spot names saved in D1 (ADR-001) | Claude | ~2 hours | Rishika, ran the migration and deploy, tested on two devices | Done |
-| DDR-009 | 2026-12-02 | Code evals for F-01, F-02, F-03 rows | Claude | ~1 hour | Rishika, ran npm test (11 of 11 passing) and checked each test name matches a FEATURES.md row | Open |
+| DDR-009 | 2026-12-02 | Code evals for F-01, F-02, F-03 rows | Claude | ~30 minutes | Rishika, ran npm test (11 of 11 passing) and checked each test name matches a FEATURES.md row | Done |
