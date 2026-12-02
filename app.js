@@ -42,7 +42,13 @@ filterBar.addEventListener('click', (event) => {
 });
 
 async function loadServerEntries() {
-  const res = await fetch(API + "/entries");
+  let res;
+  try {
+    res = await fetch(API + "/entries");
+} catch (error) {
+  showStatus("Could not reach server. Check internet connection.", false);
+  return null;
+}
   if (!res.ok) {
     showStatus('Could not load saved reviews.', false);
     return [];
@@ -91,6 +97,12 @@ function resizeImage(file) {
 async function renderReviews() {
   reviewsList.textContent = '';
   const entries = await loadServerEntries();
+
+if (entries === null) {
+  emptyState.textContent = "Could not reach the server. Check your internet connection.";
+  emptyState.classList.remove('hidden');
+  return;
+}
 
   const filtered = currentFilter === 'All'
     ? entries
