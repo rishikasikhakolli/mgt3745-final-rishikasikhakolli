@@ -5,8 +5,8 @@
 | File | Reader | Last changed | Finding | Verdict | PR |
 |---|---|---|---|---|---|
 | PROJECT.md | Human, agent | 2026-09-25 (HW5) | No reframe or three success measures; lists category ranking as Deferred, but FEATURES says Built | Rewrite | [commit a1897ec](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/commit/a1897ec), [PR #1](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/1) |
-| USERS.md | Human, agent | 2026-09-25 (HW5) | Two users and a journey, but not written as job statements | Rewrite | |
-| FEATURES.md | Human, agent | 2026-09-30 (HW5) | No row IDs (template test expects F-01a); no exclusions; "Server unreachable" still CANNOT TEST YET; template comments left in | Rewrite | |
+| USERS.md | Human, agent | 2026-09-25 (HW5) | Two users and a journey, but not written as job statements | Rewrite | [commit 648ae30](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/commit/648ae30), [PR #3](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/3) |
+| FEATURES.md | Human, agent | 2026-09-30 (HW5) | No row IDs (template test expects F-01a); no exclusions; "Server unreachable" still CANNOT TEST YET; template comments left in | Rewrite | [PR #2](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/2) |
 | ARCHITECTURE.md | Human, agent | 2026-09-30 (HW5) | ADRs belong in docs/ADR-001.md; no diagram or Trust Boundary; duplicate ADR-001 heading; template line left at bottom | Rewrite | |
 | STYLE.md | Agent | 2026-09-30 (HW5) | Tokens (pink, Roboto) don't match styles.css; template comment left in; links to docs/Instagram.md and docs/Reddit.md, which aren't in this repo | Rewrite | |
 | DESIGN.md | Agent | 2026-11-06 (template) | Template stub with placeholders; required because Travlr has a visual interface; its tokens overlap STYLE.md's with different names, so one file must own the tokens | Rewrite | |
