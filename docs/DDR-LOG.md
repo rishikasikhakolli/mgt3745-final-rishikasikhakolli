@@ -12,3 +12,4 @@
 | DDR-008 | 2026-11-19 | Photos and spot names saved in D1 (ADR-001) | Claude | ~2 hours | Rishika, ran the migration and deploy, tested on two devices | Done |
 | DDR-009 | 2026-12-02 | Code evals for F-01, F-02, F-03 rows | Claude | ~30 minutes | Rishika, ran npm test (11 of 11 passing) and checked each test name matches a FEATURES.md row | Done |
 | DDR-010 | 2026-12-02 | USERS.md users and diagram | Claude | ~20 minutes | Rishika, checked each evidence line against FEEDBACK.md | Done |
+| DDR-011 | 2026-12-02 | ARCHITECTURE.md diagram and Trust Boundary | Claude | ~20 minutes | Rishika, checked the diagram and Trust Boundary against the deployed app and ADR-001 | Open |
