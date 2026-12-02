@@ -48,7 +48,7 @@
 | Store valid entry | PASS | PASS | PASS | |
 | Reject missing text | PASS | PASS | PASS | |
 | Survive cleared cache | CANNOT TEST YET | PASS | PASS | Loaded the page from a private window with no local data and the review text loaded from D1 via the Worker, not localStorage. |
-| Server unreachable | CANNOT TEST YET | | | With wifi off, saving shows "Could not reach the server. Please try again," but if the connection drops after the page loads, reloading the feed shows a blank list with no message. To be fixed. | FAIL (partly), 2026-12-02 |
+| Server unreachable | CANNOT TEST YET | | | With wifi off, saving shows "Could not reach the server. Please try again." If the connection drops after the page loads, reloading the feed now shows "Could not reach the server. Check your internet connection." instead of a blank list (hand-built, DDR-012). | PASS, 2026-12-02 |
 | Server returns 500 | | PASS | PASS | Temporarily removed the D1 binding from wrangler.toml and redeployed, confirming the Worker's catch block returns a 500 with a readable error message instead of crashing silently. |
 | Second client writes to the same table | | DEFERRED | DEFERRED | ADR-002 says so |
 | Category prompt appears before save completes | | | PASS | Verified in live server |
