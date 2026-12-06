@@ -7,7 +7,7 @@ agent follows without being asked.
 ## Read first
 
 PROJECT.md, FEATURES.md, ARCHITECTURE.md, STANDARDS.md, TOOLS.md, STYLE.md.
-Do not read /curiosity unless asked.
+Run `npm test` before and after any change; all tests must still pass.
 
 ## Rules
 
