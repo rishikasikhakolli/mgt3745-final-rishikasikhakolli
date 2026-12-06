@@ -14,3 +14,4 @@
 | DDR-010 | 2026-12-02 | USERS.md users and diagram | Claude | ~20 minutes | Rishika, checked each evidence line against FEEDBACK.md | Done |
 | DDR-011 | 2026-12-02 | ARCHITECTURE.md diagram and Trust Boundary | Claude | ~20 minutes | Rishika, checked the diagram and Trust Boundary against the deployed app and ADR-001 | Done |
 | DDR-012 | 2026-12-02 | F-01d: message when the server can't be reached | Kept human | ~1 hour | Rishika, tested with wifi off after the page loaded | Done |
+| DDR-013 | 2026-12-06 | DESIGN.md tokens and design rationale | Claude | ~15 minutes | Rishika, checked every token against STYLE.md and styles.css | Open |
