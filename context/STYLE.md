@@ -1,6 +1,4 @@
 ---
-# Tokens: what a machine reads. Replace every value with one pulled from the
-# interface you admire. Guess the hex; precision is HW5's problem.
 color-primary: "#DD2A7B"
 color-accent: "#00C853"
 color-background: "#FFFFFF"
@@ -14,6 +12,7 @@ radius: 4px
 
 
 # STYLE.md
+STYLE.md is the source of truth for Travlr's design tokens. styles.css and DESIGN.md use the same values (checked 2026-12-02).
 
 ## Rationale
 
@@ -42,6 +41,5 @@ radius: 4px
 
 ## Sources
 
-- **Admired:** [Instagram](../docs/Instagram.md)
-
-- **Resented:** [Reddit](../docs/Reddit.md)
+- **Admired:** [Instagram](https://github.com/rishikasikhakolli/mgt3745-hw5/blob/main/docs/Instagram.md) (HW5 study)
+- **Resented:** [Reddit](https://github.com/rishikasikhakolli/mgt3745-hw5/blob/main/docs/Reddit.md) (HW5 study)
