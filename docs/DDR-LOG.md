@@ -17,4 +17,4 @@
 | DDR-013 | 2026-12-06 | DESIGN.md tokens and design rationale | Claude | ~15 minutes | Rishika, checked every token against STYLE.md and styles.css | Done |
 | DDR-014 | 2026-12-06 | AGENTS.md | Claude | ~15 minutes | Rishika, checked each rule against ADR-001, CLAUDE.md, and the HW5 bolt.new failure | Done |
 | DDR-015 | 2026-12-06 | EVALS.md success criteria, error log, code eval line | Claude | ~30 minutes | Rishika, checked each row against the test names in evals/worker.test.js and FEATURES.md | Done |
-| DDR-016 | 2026-12-07 | "Share this trip" button (DECISION-001 iterate) | Claude | ~45 minutes | Rishika, tested on laptop and phone on the live site | Open |
+| DDR-016 | 2026-12-07 | "Share this trip" button (DECISION-001 iterate) | Claude | ~45 minutes | Rishika, tested on laptop and phone on the live site | Done |
