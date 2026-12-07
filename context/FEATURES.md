@@ -12,6 +12,7 @@
 | F-06 | More than one photo, or videos, per post | Attractive | Deferred: asked for by 2 of 3 users (docs/FEEDBACK.md) |
 | F-07 | "Traveled with" | Attractive | Not yet built |
 | F-08 | In-App Photo Editing | Indifferent | Not yet built |
+| F-09 | "Share this trip" button | Performance | Built 2026-12-07 (DECISION-001: iterate) |
 
 ## Excluded
 - Trip booking
@@ -32,6 +33,12 @@
 - F-02c: IF the spot name is missing, THEN THE SYSTEM SHALL reject the review and say why.
 - F-02d: IF the chosen file is not an image, THEN THE SYSTEM SHALL reject it and say "Please select a valid image file."
 - F-02e: IF the photo is too large to store, THEN THE SYSTEM SHALL reject it and ask for a smaller image.
+
+
+*Final project: share button (DECISION-001)*
+- F-09a: WHEN the user taps "Share this trip" on a phone, THE SYSTEM SHALL open the phone's share menu with a short message and the site link.
+- F-09b: WHEN the user clicks "Share this trip" on a computer, THE SYSTEM SHALL copy the message and link and confirm "Link copied!"
+- F-09c: IF the link cannot be shared or copied, THEN THE SYSTEM SHALL show the link so the user can copy it by hand.
 
 *HW5 — Category-Based Ranking, delegated to bolt.new*
 - F-03a: WHEN a review is saved, THE SYSTEM SHALL prompt the user to select a category from {Food, Landmark, Views, Activity}.
@@ -60,3 +67,5 @@
 | Missing spot name rejected | | | | Worker returns 400 "spot name must not be empty." | PASS, 2026-11-19 |
 | Non-image file rejected | | | | Choosing a PDF shows "Please select a valid image file." | PASS, 2026-11-19 |
 | Too-large photo rejected | | | | In a Worker test before deploying, a photo over the size limit returned 400 (DDR-008). | PASS, 2026-11-19 |
+| Share button copies link on a computer | | | | | |
+| Share button opens share menu on a phone | | | | | |
