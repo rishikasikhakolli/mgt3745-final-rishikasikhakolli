@@ -16,4 +16,4 @@
 | DDR-012 | 2026-12-02 | F-01d: message when the server can't be reached | Kept human | ~1 hour | Rishika, tested with wifi off after the page loaded | Done |
 | DDR-013 | 2026-12-06 | DESIGN.md tokens and design rationale | Claude | ~15 minutes | Rishika, checked every token against STYLE.md and styles.css | Done |
 | DDR-014 | 2026-12-06 | AGENTS.md | Claude | ~15 minutes | Rishika, checked each rule against ADR-001, CLAUDE.md, and the HW5 bolt.new failure | Done |
-| DDR-015 | 2026-12-06 | EVALS.md success criteria, error log, code eval line | Claude | ~30 minutes | Rishika, checked each row against the test names in evals/worker.test.js and FEATURES.md | Open |
+| DDR-015 | 2026-12-06 | EVALS.md success criteria, error log, code eval line | Claude | ~30 minutes | Rishika, checked each row against the test names in evals/worker.test.js and FEATURES.md | Done |
