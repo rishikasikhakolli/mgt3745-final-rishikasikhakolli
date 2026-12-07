@@ -111,8 +111,13 @@ button {
 button:hover {
   background-color: var(--primary-hover);
 }
-
-#save-status {
+.share-row {
+  margin-bottom: calc(var(--space-unit) * 2);
+}
+#share-btn {
+  width: auto;
+}
+#save-status, #share-status {
   margin-top: var(--space-unit);
   padding: calc(var(--space-unit) * 1.5);
   border-radius: var(--radius);
@@ -120,12 +125,12 @@ button:hover {
   font-weight: 500;
 }
 
-#save-status.success {
+#save-status.success, #share-status.success {
   background-color: var(--accent-color);
   color: var(--text-color);
 }
 
-#save-status.error {
+#save-status.error, #share-status.error {
   background-color: #fed7d7;
   color: var(--error-color);
 }

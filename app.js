@@ -16,6 +16,12 @@ const saveStatus = document.getElementById('save-status');
 const emptyState = document.getElementById('empty-state');
 const reviewsList = document.getElementById('reviews-list');
 const filterBar = document.getElementById('filter-bar');
+const shareBtn = document.getElementById('share-btn');
+const shareStatus = document.getElementById('share-status');
+
+// DECISION-001 (resolved 2026-12-07: iterate): a one-tap way for posters to
+// remind friends to check the trip.
+const SHARE_MESSAGE = "Follow my trip on Travlr! Photos and quick reviews from the spots I'm visiting:";
 
 let currentBase64Image = '';
 let selectedCategory = '';
@@ -165,6 +171,36 @@ function showStatus(message, isSuccess) {
     saveStatus.classList.add('hidden');
   }, 3000);
 }
+
+function showShareStatus(message, isSuccess) {
+  shareStatus.textContent = message;
+  shareStatus.className = isSuccess ? 'success' : 'error';
+  shareStatus.classList.remove('hidden');
+
+  setTimeout(() => {
+    shareStatus.classList.add('hidden');
+  }, 6000);
+}
+
+// Phones open their share sheet (Messages, WhatsApp, ...); laptops copy the
+// link and message to the clipboard. If neither works, show the link so it
+// can be copied by hand.
+shareBtn.addEventListener('click', async () => {
+  const url = window.location.origin + window.location.pathname;
+
+  try {
+    if (navigator.share) {
+      await navigator.share({ title: 'Travlr', text: SHARE_MESSAGE, url });
+      showShareStatus('Thanks for sharing your trip!', true);
+      return;
+    }
+    await navigator.clipboard.writeText(SHARE_MESSAGE + ' ' + url);
+    showShareStatus('Link copied! Paste it in a text to your friends.', true);
+  } catch (error) {
+    if (error && error.name === 'AbortError') return; // closed the share sheet
+    showShareStatus('Could not copy automatically. Copy this link: ' + url, false);
+  }
+});
 
 function resetForm() {
   spotNameInput.value = '';
