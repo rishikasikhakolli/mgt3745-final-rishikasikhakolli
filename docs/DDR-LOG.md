@@ -18,4 +18,3 @@
 | DDR-014 | 2026-12-06 | AGENTS.md | Claude | ~15 minutes | Rishika, checked each rule against ADR-001, CLAUDE.md, and the HW5 bolt.new failure | Done |
 | DDR-015 | 2026-12-06 | EVALS.md success criteria, error log, code eval line | Claude | ~30 minutes | Rishika, checked each row against the test names in evals/worker.test.js and FEATURES.md | Done |
 | DDR-016 | 2026-12-07 | "Share this trip" button (DECISION-001 iterate) | Claude | ~45 minutes | Rishika, tested on laptop and phone on the live site | Done |
-| DDR-017 | 2026-12-07 | EVALS.md judgment eval, RAT and production verdicts, Stake resolutions | Claude | ~30 minutes | Rishika, graded every judgment question herself and checked each verdict against FEEDBACK.md | Open |
