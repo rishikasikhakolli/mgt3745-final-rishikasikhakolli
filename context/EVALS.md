@@ -1,6 +1,7 @@
 # EVALS.md
 
 ## Final
+
 ### Success criteria
 | Row | What must be true | Checked by | Where |
 |---|---|---|---|
@@ -29,7 +30,7 @@ Every failure observed during the final project, sorted by count.
 
 ### Evals
 - **Code:** `npm test`: 11 tests, 11 passing (`evals/worker.test.js`). The tests run the real Worker against a fake database, so they never touch the live D1.
-- **Judgment:** to come (docs/JUDGMENT.md).
+- **Judgment:** 6 questions, two graders (me and a peer), agreement 6 of 6 ([docs/JUDGMENT.md](../docs/JUDGMENT.md)). Every answer was Pass, so the set confirms the basics but is too easy to show what to improve.
 
 ### Riskiest assumption (RAT)
 Friends will actually open a shared Travlr link and look at the trip cards. I'll know it's false if fewer than 2 of my 3 real users open the feed after I share it with them.
@@ -38,11 +39,36 @@ Friends will actually open a shared Travlr link and look at the trip cards. I'll
 - **Tight:** At least 2 of my 3 real users will open the Travlr link within 24 hours of my sending it.
      - Resolved 2026-11-19: 3 of 3 opened the link within 24 hours ([docs/FEEDBACK.md](../docs/FEEDBACK.md)). Held.
 - **Loose:** Users will react more to the photos than to the review text.
+  - Resolved 2026-12-07: Held. 2 of 3 users' comments were about photos or media ("I wish I could input all the foods in one post"; "It would be cool to add videos"), and 0 of 3 commented on the review text ([docs/FEEDBACK.md](../docs/FEEDBACK.md)).
 - **Open:** At least one user will ask how to post their own trip. Resolves when I collect feedback in docs/FEEDBACK.md.
+  - Resolved 2026-12-07: Did not happen. No user asked how to post their own trip; all 3 posted on their own without asking ([docs/FEEDBACK.md](../docs/FEEDBACK.md)), which suggests posting was clear enough not to need explaining.
+
+### RAT verdict (2026-12-07)
+**Held.** The riskiest assumption was that friends would actually open a shared Travlr link and look at the trip cards, and it would be false if fewer than 2 of 3 real users opened it. All 3 of 3 opened the link within 24 hours and posted a review ([docs/FEEDBACK.md](../docs/FEEDBACK.md)). The new risk is coming back: no one posted again after the first day ([docs/DECISION-001.md](../docs/DECISION-001.md)).
+
+### Production verdict (2026-12-07)
+**Ready for a small, trusted group of friends; not ready for a public launch.**
+
+Ready because:
+- All 11 code evals pass, and every Must-be row passes on the live site (FEATURES.md).
+- Both judgment graders passed all 6 questions (docs/JUDGMENT.md).
+- The guardrail held: 0 missing or mismatched reviews on a second device (DECISION-001).
+- Error states are handled: offline, wrong file type, missing fields (F-01d, F-02d).
+- It runs on free tiers well inside their limits (docs/SOURCING-AUDIT.md).
+
+Not ready for the public because:
+- There are no accounts: anyone with the link can read and post, and no one can delete a post (ADR-001, FEATURES.md Excluded).
+- Everyone shares one feed, and it shows oldest first, so old test posts appear before real trips (docs/JUDGMENT.md, Notes).
+- No one came back after the first day (DECISION-001), and the share button to help with that is only days old.
+
+Before a wider release: clear out the test posts, show newest first or add trip tabs (F-05), and add a way to delete your own post.
 
 ## HW5 History
 
+Kept as written in HW5. Links in this section refer to files in the HW5 repository (https://github.com/rishikasikhakolli/mgt3745-hw5); files with the same names in this repository (docs/JUDGMENT.md, evals/worker.test.js) are the final project's versions.
+
 The verification table from HW3, grown up. Five sections, in this order.
+
 The first two are written and committed BEFORE any tool sees the spec.
 
 ## 1. RAT statement
@@ -55,7 +81,7 @@ The riskiest assumption is that bolt.new will save the category through my Worke
 - **Tight:** At least 3 of 7 EARS rows will pass on the tool's first output.
   - Resolved 2026-09-29: 5 of 7.
 - **Loose:** bolt will follow STYLE.md tokens better than AI Studio.
-  -   - Resolved 2026-09-29: bolt matched 7 of 8 STYLE.md tokens exactly while AI Studio renamed them and matched only 4.
+  - Resolved 2026-09-29: bolt matched 7 of 8 STYLE.md tokens exactly while AI Studio renamed them and matched only 4.
 - **Open:** The tool will introduce a dependency I did not ask for. Resolves when I read package.json.
   - Resolved 2026-09-29: False. No dependency added — bolt's export used only vanilla DOM APIs (fetch, FileReader, querySelectorAll), package.json unchanged.
 
