@@ -14,7 +14,7 @@
 | CLAUDE.md | Agent | 2026-09-25 (HW5) | Rules still accurate; references /curiosity, which was not carried forward | Keep | [PR #6](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/6) |
 | AGENTS.md | Agent | 2026-09-25 (HW5) | Still the "arrives in Module 6" preview; root AGENTS.md points to it | Rewrite | [PR #8](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/8) |
 | SKILLS.md | Agent | 2026-09-30 (HW5) | Concrete patterns from real HW5 failures; failure-handling pattern overlaps CLAUDE.md and STANDARDS.md, but they don't conflict | Keep | No changes. |
-| EVALS.md | Human, agent | 2026-09-30 (HW5) | All HW5 (bolt.new RAT); links tests and docs not in this repo; "7 EARS rows" vs 5 | Rewrite | [commit a55b0a7](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/commit/a55b0a7) |
+| EVALS.md | Human, agent | 2026-09-30 (HW5) | All HW5 (bolt.new RAT); links tests and docs not in this repo; "7 EARS rows" vs 5 | Rewrite | [commit a55b0a7](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/commit/a55b0a7) (RAT and Stake), [PR #9](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/9) (success criteria, error log, code eval), [PR #11](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/11) (judgment eval, verdicts, Stakes) |
 | TOOLS.md | Agent | 2026-09-25 (HW5) | No bolt.new or AI Studio rows; missing HW7 columns (Ring, Checked on, Limit or price, Exit) | Rewrite | [commit c39483a](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/commit/c39483a) |
 
 ### Changes made
