@@ -67,5 +67,5 @@
 | Missing spot name rejected | | | | Worker returns 400 "spot name must not be empty." | PASS, 2026-11-19 |
 | Non-image file rejected | | | | Choosing a PDF shows "Please select a valid image file." | PASS, 2026-11-19 |
 | Too-large photo rejected | | | | In a Worker test before deploying, a photo over the size limit returned 400 (DDR-008). | PASS, 2026-11-19 |
-| Share button copies link on a computer | | | | | |
-| Share button opens share menu on a phone | | | | | |
+| Share button copies link on a computer | | | | Clicked "Share this trip" on the live site on my laptop and "Link copied!" appeared and the pasted text had the message and link (F-09b). | PASS, 2026-12-07 |
+| Share button opens share menu on a phone | | | | Tapped "Share this trip" on the live site on my phone and the share menu opened with the message and link (F-09a). | PASS, 2026-12-07 |
