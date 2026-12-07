@@ -1,6 +1,35 @@
 # EVALS.md
 
 ## Final
+### Success criteria
+| Row | What must be true | Checked by | Where |
+|---|---|---|---|
+| F-01a | Entries come back in creation order | test | `evals/worker.test.js` "F-01a" |
+| F-01b | A valid entry is stored and confirmed | test | `evals/worker.test.js` "F-01b" |
+| F-01c, F-01e | Missing or whitespace-only text is rejected with a reason | test | `evals/worker.test.js` "F-01c", "F-01e" |
+| F-01d | If the server can't be reached, the page says so | human | FEATURES.md Verification, "Server unreachable" (wifi-off test, 2026-12-02) |
+| F-02a | Photo and spot name are saved and show on any device | test, human | `evals/worker.test.js` "F-02a" (two tests, incl. the HW4 mismatch bug); posted on laptop, checked on phone 2026-11-19 |
+| F-02b | Photos are shrunk to 1000px wide before upload | human | FEATURES.md Verification, "Photo shrunk before upload" |
+| F-02c | Missing spot name is rejected | test | `evals/worker.test.js` "F-02c" |
+| F-02d | Non-image files are rejected | test, human | `evals/worker.test.js` "F-02d"; choosing a PDF on the live site |
+| F-02e | Photos too large to store are rejected | test | `evals/worker.test.js` "F-02e" |
+| F-03b, F-03d | Category is stored; invalid categories are rejected | test | `evals/worker.test.js` "F-03b", "F-03d" |
+
+### Error-analysis log
+Every failure observed during the final project, sorted by count.
+
+| Failure (a few words) | Count | Source | Category |
+|---|---|---|---|
+| File pasted or saved incompletely, or in the wrong place (Worker paste cut off; test file in evals/queries/; extra brace and apostrophe in hand-built code) | 3 | me | process |
+| Edited or committed to the wrong place (direct commits instead of PRs; PR #7 changed the root AGENTS.md) | 2 | me | process |
+| Live site couldn't reach the Worker: CORS allowed only my old HW5 Codespace address | 1 | config | architecture |
+| Browser kept the old app.js after deploy, so the new Worker rejected saves ("spot name must not be empty") | 1 | cache | deploy |
+| Feed went blank with no message when the server was unreachable (F-01d) | 1 | app | error handling |
+| `npx wrangler login` failed in Codespaces; `--device` worked | 1 | tool | setup |
+
+### Evals
+- **Code:** `npm test`: 11 tests, 11 passing (`evals/worker.test.js`). The tests run the real Worker against a fake database, so they never touch the live D1.
+- **Judgment:** to come (docs/JUDGMENT.md).
 
 ### Riskiest assumption (RAT)
 Friends will actually open a shared Travlr link and look at the trip cards. I'll know it's false if fewer than 2 of my 3 real users open the feed after I share it with them.
