@@ -19,7 +19,7 @@ Never put a credential in this file. A key, token, or password anywhere in the r
 | Claude | Drafting help, logged in DDRs | Adopt | 2026-11-10 | Free: limited; Pro $20/month | Stop usage |
 | Google AI Studio | Code edits (non-sensitive code only) | Adopt | 2026-11-10 | Free; Google may read free-tier input | Copilot |
 | bolt.new | Not used anymore | Hold | 2026-11-10 | Free: 1M tokens/month | Already replaced by AI Studio |
-| gemini-3.5-flash | Not used (template leftover) | Hold | 2026-11-10 | Not used | Remove from wrangler.toml |
+| gemini-3.5-flash | Not used (template leftover) | Hold | 2026-11-10 | Not used | Removed from wrangler.toml on 2026-11-11, when Travlr's Worker replaced the template's |
 
 ## Trust Boundary crossings
 
