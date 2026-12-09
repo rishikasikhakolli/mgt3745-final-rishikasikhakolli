@@ -42,6 +42,12 @@ npx wrangler dev               # runs the Worker locally
 | Tools and Trust Boundary | [context/TOOLS.md](context/TOOLS.md) |
 | Deployment notes | [docs/DEPLOY.md](docs/DEPLOY.md) |
 | Self-review with Homogenization Check | [docs/SELF-REVIEW.md](docs/SELF-REVIEW.md) |
+| Judgment eval | [docs/JUDGMENT.md](docs/JUDGMENT.md) |
+| Code evals and decision metric | [evals/worker.test.js](evals/worker.test.js), [evals/queries/reviews-after-share.sql](evals/queries/reviews-after-share.sql) |
+| Worker (backend) | [worker/](worker/) |
+| Agent pointer files | [AGENTS.md](AGENTS.md), [.github/copilot-instructions.md](.github/copilot-instructions.md) |
+| Prompt file used (Audit 1, DDR-001) | [.github/prompts/audit.prompt.md](.github/prompts/audit.prompt.md) |
+| Pull request template | [.github/pull_request_template.md](.github/pull_request_template.md) |
 
 ## AI Use
 
