@@ -39,9 +39,9 @@ Every Audit 1 verdict was carried out (see the PR column above). This pass check
 | STANDARDS.md | Human | 2026-12-06 | No duplicate rules; every rule still followed in the code. | Keep | |
 | CLAUDE.md | Agent | 2026-12-06 | Rules accurate, including the npm test rule. | Keep | |
 | AGENTS.md | Agent | 2026-12-06 | Builder rules match ADR-001 and the tests; the root AGENTS.md points here. | Keep | |
-| SKILLS.md | Agent | 2026-11-09 | Only HW5 lessons; nothing from the final build (CORS, cached app.js after deploy, `wrangler login --device`, cut-off pastes). Cites "ADR-002," now labeled HW4 history in ARCHITECTURE.md. | Rewrite | |
+| SKILLS.md | Agent | 2026-11-09 | Only HW5 lessons; nothing from the final build (CORS, cached app.js after deploy, `wrangler login --device`, cut-off pastes). Cites "ADR-002," now labeled HW4 history in ARCHITECTURE.md. | Rewrite | [PR #12](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/12) |
 | EVALS.md | Human, agent | 2026-12-07 | RAT, all three Stakes, success criteria, error log, judgment eval, and both verdicts are in. | Keep | |
-| TOOLS.md | Agent | 2026-11-11 | Accurate, but the gemini-3.5-flash row still says "Remove from wrangler.toml"; it was removed when Travlr's Worker replaced the template's. | Rewrite (one row) | |
+| TOOLS.md | Agent | 2026-11-11 | Accurate, but the gemini-3.5-flash row still says "Remove from wrangler.toml"; it was removed when Travlr's Worker replaced the template's. | Rewrite (one row) | [PR #13](https://github.com/rishikasikhakolli/mgt3745-final-rishikasikhakolli/pull/13) |
 
 ### Changes made
 - SKILLS.md: added the final build's lessons and fixed the ADR reference (PR linked above).
