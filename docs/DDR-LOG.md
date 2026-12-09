@@ -19,4 +19,4 @@
 | DDR-015 | 2026-12-06 | EVALS.md success criteria, error log, code eval line | Claude | ~30 minutes | Rishika, checked each row against the test names in evals/worker.test.js and FEATURES.md | Done |
 | DDR-016 | 2026-12-07 | "Share this trip" button (DECISION-001 iterate) | Claude | ~45 minutes | Rishika, tested on laptop and phone on the live site | Done |
 | DDR-017 | 2026-12-07 | EVALS.md judgment eval, RAT and production verdicts, Stake resolutions | Claude | ~30 minutes | Rishika, graded every judgment question herself and checked each verdict against FEEDBACK.md | Done |
-| DDR-018 | 2026-12-09 | DEPLOY.md deployment notes | Claude | ~10 minutes | Rishika, checked each step against wrangler.toml, the Pages settings, and her own deploys | Open |
+| DDR-018 | 2026-12-09 | DEPLOY.md deployment notes | Claude | ~10 minutes | Rishika, checked each step against wrangler.toml, the Pages settings, and her own deploys | Done |
