@@ -10,6 +10,8 @@
 | Communication | [README.md](../README.md), [AUDIT.md](AUDIT.md), [DEPLOY.md](DEPLOY.md) | Some fixes went straight to main instead of through PRs by accident. |
 | Craft | Live site: https://rishikasikhakolli.github.io/mgt3745-final-rishikasikhakolli/, [DESIGN.md](../context/DESIGN.md), [STYLE.md](../context/STYLE.md) | A friend opening the link lands on the posting form, not the trip. I'd show the feed first for visitors, and give old reviews a clearer look. |
 
+***What the evidence supports:** problem-solution fit, not product-market fit. All 3 of 3 real users opened the link and posted, and 1 said they'd be very disappointed to lose it (FEEDBACK.md), but no one came back after the first day (DECISION-001), and three users is too few to claim more.*
+
 ## Homogenization Check
 - I travel often, text scattered photos to friends, and forget details because nothing was written down. An AI could write a generic travel app, but not this reason for one.
 - I reframed the problem from "a less judgmental social platform" to "quick, low-pressure recording that friends can follow," and when offered a technical RAT or a user one, I chose the user one.
