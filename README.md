@@ -6,7 +6,7 @@
 
 **Status:** Working. Reviews, photos, and spot names save to the server and show on any device. Older reviews (before 2026-11-19) show without photos because those were only stored in the original browser.
 
-**Hours spent:** ~9 on final repo (as of 2026-11-11), plus earlier work (~45 hours)
+**Hours spent:** ~26 on the final repo (as of 2026-12-09), plus earlier work on this problem in HW1–HW5 (~45 hours)
 
 ## See It Work
 
@@ -45,4 +45,4 @@ npx wrangler dev               # runs the Worker locally
 
 ## AI Use
 
-Claude drafted ADR-001, the Audit 1 findings, and most of the HW7 sourcing audit rows. GitHub Copilot ran the /audit prompt file. I checked every number at its source, ran every command myself, and set the final verdicts, scores, and rings. Each use is logged with its verification in [docs/DDR-LOG.md](docs/DDR-LOG.md).
+Claude (Claude Opus 5.5) helped draft most of the documentation (ADR-001, the Audit 1 findings, the HW7 sourcing audit rows, FEATURES.md, USERS.md, ARCHITECTURE.md, DESIGN.md, EVALS.md, DEPLOY.md, and the self-review) and wrote the photo build, the code evals, and the share button. GitHub Copilot ran the /audit prompt file for Audit 1. I hand-built the offline message (F-01d), recruited and observed the real users, made every decision (the reframe, the RAT, the Gate, the rings, the DECISION-001 call), ran every command and deploy myself, and tested everything on the live site. A peer, not an AI, was the second judgment grader. Each use is logged with its verification in [docs/DDR-LOG.md](docs/DDR-LOG.md).
