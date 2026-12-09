@@ -11,7 +11,7 @@ Load-on-demand: an agent reads the heading first and the body only when relevant
 status element with `textContent`; wrap the call in try/catch for network
 errors; never throw to the console.
 
-**Because:** localStorage never failed; the network does (ADR-002).
+**Because:** localStorage never failed; the network does (HW4 ADR-002, now in ARCHITECTURE.md history).
 
 ## Delegation guidance: what to paste, what to check first
 **Paste, in order:** PROJECT, FEATURES (rows marked), STYLE, STANDARDS, TOOLS, then the current page files. One instruction line naming the files it may touch.
@@ -35,3 +35,17 @@ errors; never throw to the console.
 **Check first:** whether the delegated field needs server-side validation alongside data already being saved, a tool defaulting to "prompt after save" can't work if so, since there's no endpoint to update a field after the row already exists.
 
 **Reliably wrong (this week):** AI Studio built a modal that prompts for category after the review is saved, not anticipating the Worker would validate it on the same request as the rest of the entry.
+
+
+
+## Pattern: deploying changes to the Worker and the page together
+**When:** a change touches both worker/src/index.js and app.js.
+
+**Do:** deploy the Worker, push app.js, wait for Pages to update, then hard-refresh (Cmd+Shift+R) before testing. Check that the Worker's CORS origin matches the Pages address.
+
+**Because:** in the final build, the browser kept the old app.js and the new Worker rejected its saves, and the live site couldn't reach the Worker until CORS allowed the Pages address.
+
+## Delegation guidance: pasting long files
+**Paste:** the whole file, then check it before running anything: `node --check app.js`, and `tail` the file to confirm the last lines arrived.
+
+**Reliably wrong (final build):** long pastes got cut off (the Worker failed to deploy with "Unexpected end of file"), a test file was saved in the wrong folder, and in Codespaces `npx wrangler login` fails; use `npx wrangler login --device`.
