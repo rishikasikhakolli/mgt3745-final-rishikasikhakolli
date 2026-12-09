@@ -47,3 +47,4 @@ Every Audit 1 verdict was carried out (see the PR column above). This pass check
 - SKILLS.md: added the final build's lessons and fixed the ADR reference (PR linked above).
 - TOOLS.md: marked the Gemini row as removed (PR linked above).
 - Since Audit 1: ADR-001 accepted, Travlr's Worker moved into worker/, photos and spot names moved into D1, 11 code evals added, DDR-001 to DDR-019 logged.
+- No key-leak test: Travlr calls no AI model and has no API key, so the template's Gemini key-leak test (worker/test/key.test.js) and its `test:proxy` script were removed on 2026-12-02.
