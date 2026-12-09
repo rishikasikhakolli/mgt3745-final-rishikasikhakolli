@@ -24,4 +24,26 @@
 - `worker/` kept: Travlr uses a Cloudflare Worker + D1 backend.
 - Audit 1 verdicts carried out between 2026-11-17 and 2026-12-06 and each fix is linked in the PR column. Some fixes went straight to main by mistake instead of through a pull request so they are linked by commit.
 
-## Audit 2: <YYYY-MM-DD> (final-iteration window, December 9 to 14)
+## Audit 2: 2026-12-09 (final-iteration window, December 9 to 14)
+
+Every Audit 1 verdict was carried out (see the PR column above). This pass checks whether each file is still accurate after the final build. Findings by me, drafted with Claude (DDR-020).
+
+| File | Reader | Last changed | Finding | Verdict | PR |
+|---|---|---|---|---|---|
+| PROJECT.md | Human, agent | 2026-11-17 | Reframe and three success measures are in, and all three were measured (DECISION-001). Scope matches FEATURES.md. | Keep | |
+| USERS.md | Human, agent | 2026-12-02 | Job statements with evidence from real users; secondary user matches PROJECT.md. | Keep | |
+| FEATURES.md | Human, agent | 2026-12-07 | Every row has an ID and a verdict; F-01d now PASS; F-09 (share button) added and verified. F-01a (oldest first) works as written but is flagged in the production verdict. | Keep | |
+| ARCHITECTURE.md | Human, agent | 2026-12-02 | Diagram and Trust Boundary match the deployed app. The share button adds no new crossing (it shares only the public link). | Keep | |
+| STYLE.md | Agent | 2026-12-06 | Source of truth for tokens; matches styles.css. | Keep | |
+| DESIGN.md | Agent | 2026-12-06 | Tokens match STYLE.md and styles.css. | Keep | |
+| STANDARDS.md | Human | 2026-12-06 | No duplicate rules; every rule still followed in the code. | Keep | |
+| CLAUDE.md | Agent | 2026-12-06 | Rules accurate, including the npm test rule. | Keep | |
+| AGENTS.md | Agent | 2026-12-06 | Builder rules match ADR-001 and the tests; the root AGENTS.md points here. | Keep | |
+| SKILLS.md | Agent | 2026-11-09 | Only HW5 lessons; nothing from the final build (CORS, cached app.js after deploy, `wrangler login --device`, cut-off pastes). Cites "ADR-002," now labeled HW4 history in ARCHITECTURE.md. | Rewrite | |
+| EVALS.md | Human, agent | 2026-12-07 | RAT, all three Stakes, success criteria, error log, judgment eval, and both verdicts are in. | Keep | |
+| TOOLS.md | Agent | 2026-11-11 | Accurate, but the gemini-3.5-flash row still says "Remove from wrangler.toml"; it was removed when Travlr's Worker replaced the template's. | Rewrite (one row) | |
+
+### Changes made
+- SKILLS.md: added the final build's lessons and fixed the ADR reference (PR linked above).
+- TOOLS.md: marked the Gemini row as removed (PR linked above).
+- Since Audit 1: ADR-001 accepted, Travlr's Worker moved into worker/, photos and spot names moved into D1, 11 code evals added, DDR-001 to DDR-020 logged.
