@@ -20,3 +20,4 @@
 | DDR-016 | 2026-12-07 | "Share this trip" button (DECISION-001 iterate) | Claude | ~45 minutes | Rishika, tested on laptop and phone on the live site | Done |
 | DDR-017 | 2026-12-07 | EVALS.md judgment eval, RAT and production verdicts, Stake resolutions | Claude | ~30 minutes | Rishika, graded every judgment question herself and checked each verdict against FEEDBACK.md | Done |
 | DDR-018 | 2026-12-09 | DEPLOY.md deployment notes | Claude | ~10 minutes | Rishika, checked each step against wrangler.toml, the Pages settings, and her own deploys | Done |
+| DDR-019 | 2026-12-09 | Audit 2 draft, SKILLS.md and TOOLS.md fixes | Claude | ~20 minutes | Rishika, reread each context file and agreed with or changed every verdict | Open |
